@@ -1,0 +1,29 @@
+{
+  "common": {
+    "home": "Home",
+    "courses": "Courses",
+    "enrollment": "Enrollment",
+    "browseCourses": "Browse courses",
+    "apply": "Apply filters",
+    "clear": "Clear filters",
+    "search": "Search",
+    "sortBy": "Sort by"
+  },
+  "footer": {
+    "description": "Practical IT courses for your next step in IT.",
+    "copyright": "© 2026 Course School"
+  },
+  "courses": {
+    "title": "Explore our courses",
+    "description": "Find the right course for your next step in IT.",
+    "catalog": "Course catalog",
+    "searchPlaceholder": "Search courses",
+    "filters": "Filters",
+    "category": "Category",
+    "level": "Level",
+    "price": "Price",
+    "popular": "Most popular",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low"
+  }
+}

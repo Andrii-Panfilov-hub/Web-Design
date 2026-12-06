@@ -1,0 +1,27 @@
+<article class="course-card">
+  <picture>
+    <source type="image/webp"
+            srcset="<%= course.widths.map(w => `./assets/img/${course.id}-${w}.webp ${w}w`).join(', ') %>"
+            sizes="<%= sizes %>" />
+    <img
+      class="course-card__image"
+      src="./assets/img/<%= course.id %>-400.jpg"
+      srcset="<%= course.widths.map(w => `./assets/img/${course.id}-${w}.jpg ${w}w`).join(', ') %>"
+      sizes="<%= sizes %>"
+      alt=""
+      width="400"
+      height="<%= course.height %>"
+      loading="lazy"
+    />
+  </picture>
+  <p class="course-card__meta"><%= course.category %> / <%= course.level %></p>
+  <h3 class="course-card__title"><%= course.title %></h3>
+  <p class="course-card__description"><%= course.description %></p>
+  <p class="course-card__duration"><%= course.hours %> hours / <%= course.lessons %> lessons</p>
+  <p class="course-card__price"><strong>$<%= course.price %></strong></p>
+  <% if (course.id === "frontend") { %>
+    <a href="details.html" class="course-card__button">View course</a>
+  <% } else { %>
+    <button type="button" class="course-card__button" disabled>View course</button>
+  <% } %>
+</article>

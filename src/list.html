@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse online IT courses by category and level." />
+  <title>Courses | Course School</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <%- include("partials/header", { active: "courses" }) %>
+
+  <main class="courses" id="main">
+    <section class="courses__intro">
+      <h1 data-i18n="courses.title">Explore our courses</h1>
+      <p data-i18n="courses.description">Find the right course for your next step in IT.</p>
+    </section>
+
+    <div class="courses__layout">
+      <aside class="filters" aria-labelledby="filters-title">
+        <h2 id="filters-title" data-i18n="courses.filters">Filters</h2>
+
+        <form class="filters__form" action="list.html" method="get">
+          <fieldset class="filters__group">
+            <legend data-i18n="courses.category">Category</legend>
+
+            <label for="category-development">
+              <input type="checkbox" id="category-development"
+                     name="category" value="development" />
+              Development
+            </label>
+
+            <label for="category-data">
+              <input type="checkbox" id="category-data"
+                     name="category" value="data-science" />
+              Data Science
+            </label>
+
+            <label for="category-design">
+              <input type="checkbox" id="category-design"
+                     name="category" value="design" />
+              Design
+            </label>
+
+            <label for="category-security">
+              <input type="checkbox" id="category-security"
+                     name="category" value="cybersecurity" />
+              Cybersecurity
+            </label>
+          </fieldset>
+
+          <fieldset class="filters__group">
+            <legend data-i18n="courses.level">Level</legend>
+
+            <label for="level-beginner">
+              <input type="checkbox" id="level-beginner"
+                     name="level" value="beginner" />
+              Beginner
+            </label>
+
+            <label for="level-intermediate">
+              <input type="checkbox" id="level-intermediate"
+                     name="level" value="intermediate" />
+              Intermediate
+            </label>
+
+            <label for="level-advanced">
+              <input type="checkbox" id="level-advanced"
+                     name="level" value="advanced" />
+              Advanced
+            </label>
+          </fieldset>
+
+          <fieldset class="filters__group">
+            <legend data-i18n="courses.price">Price</legend>
+
+            <label for="price-free">
+              <input type="checkbox" id="price-free"
+                     name="price" value="free" />
+              Free
+            </label>
+
+            <label for="price-paid">
+              <input type="checkbox" id="price-paid"
+                     name="price" value="paid" />
+              Paid
+            </label>
+          </fieldset>
+
+          <button type="submit" data-i18n="common.apply">Apply filters</button>
+          <button type="reset" data-i18n="common.clear">Clear filters</button>
+        </form>
+      </aside>
+
+      <section class="catalog" aria-labelledby="catalog-title">
+        <h2 id="catalog-title" data-i18n="courses.catalog">Course catalog</h2>
+
+        <form class="catalog__controls" action="list.html" method="get">
+          <label for="search" data-i18n="common.search">Search</label>
+          <input
+            type="search"
+            id="search"
+            name="q"
+            placeholder="Search courses"
+            data-i18n-placeholder="courses.searchPlaceholder"
+          />
+
+          <label for="sort" data-i18n="common.sortBy">Sort by</label>
+          <select id="sort" name="sort">
+            <option value="popular" data-i18n="courses.popular">Most popular</option>
+            <option value="price-asc" data-i18n="courses.priceAsc">Price: low to high</option>
+            <option value="price-desc" data-i18n="courses.priceDesc">Price: high to low</option>
+          </select>
+
+          <button type="submit" data-i18n="common.search">Search</button>
+        </form>
+
+        <p class="catalog__count">Showing <%= courses.length %> courses</p>
+
+        <ul class="catalog__list">
+          <% courses.forEach(course => { %>
+            <li>
+              <%- include("partials/card", {
+                course: course,
+                sizes: "(min-width: 1280px) 288px, (min-width: 768px) 45vw, calc(100vw - 32px)"
+              }) %>
+            </li>
+          <% }); %>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <%- include("partials/footer") %>
+</body>
+</html>
