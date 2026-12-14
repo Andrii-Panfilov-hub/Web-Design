@@ -1,0 +1,52 @@
+@use "../abstracts" as *;
+
+.course-card {
+  @include flex(column, flex-start, stretch, $space-3);
+
+  height: 100%;
+  padding: $space-4;
+  border: 1px solid $color-surface-alt;
+  border-radius: $radius-lg;
+  background: $color-white;
+  overflow: hidden;
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: $radius-md;
+  }
+
+  &__meta {
+    @include text-style(rem($font-caption), 1.5, 500);
+
+    color: $color-muted;
+  }
+
+  &__title {
+    color: $color-text;
+  }
+
+  &__description {
+    @include text-style(rem(14), 1.5);
+
+    color: $color-text;
+  }
+
+  &__duration {
+    @include text-style(rem($font-caption), 1.5);
+
+    color: $color-muted;
+  }
+
+  &__price {
+    @include text-style(rem(20), 1.4, 700);
+
+    margin-top: auto;
+    color: $color-primary;
+  }
+
+  &__button {
+    width: 100%;
+  }
+}

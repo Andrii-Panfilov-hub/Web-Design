@@ -1,14 +1,89 @@
-// _variables.scss
-$u-space-1: 4px;
-$u-space-2: 8px;
-$u-space-3: 12px;
-$u-space-4: 16px;
-$u-space-5: 24px;
+// Colors
+$color-primary: #692c3e;
+$color-primary-hover: #542132;
+$color-surface: #f7f3eb;
+$color-surface-alt: #e5d9c8;
+$color-text: #292522;
+$color-muted: #75675d;
+$color-white: #fff;
+$color-black: #000;
 
-$u-font-base: 16px;
-$u-font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+// Fonts
+$font-heading: "Lora", georgia, serif;
+$font-body: "Inter", system-ui, sans-serif;
+$font-base: 16px;
 
-$u-color-bg: #0f172a;
-$u-color-text: #e2e8f0;
-$u-color-accent: #38bdf8;
-$u-color-muted: #94a3b8;
+// Typography
+$font-h1-mobile: 28px;
+$font-h1-desktop: 32px;
+$font-h2-mobile: 22px;
+$font-h2-desktop: 24px;
+$font-h3-mobile: 18px;
+$font-h3-desktop: 20px;
+$font-caption: 13px;
+
+// Spacing
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-8: 32px;
+$space-10: 40px;
+$space-12: 48px;
+$space-16: 64px;
+$space-20: 80px;
+$space: (
+  0: 0,
+  1: $space-1,
+  2: $space-2,
+  3: $space-3,
+  4: $space-4,
+  5: $space-5,
+  6: $space-6,
+  8: $space-8,
+  10: $space-10,
+  12: $space-12,
+  16: $space-16,
+  20: $space-20
+);
+
+// Breakpoints
+$breakpoints: (
+  sm: 360px,
+  md: 768px,
+  lg: 1280px
+);
+
+// Layout
+$container-max: 1248px;
+$gutter-sm: 16px;
+$gutter-md: 24px;
+$grid-columns: 12;
+
+// Border radius
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 12px;
+
+// Animation
+$duration: (
+  fast: 120ms,
+  base: 200ms,
+  slow: 320ms
+);
+$easing: cubic-bezier(0.2, 0, 0, 1);
+
+// Starter template compatibility
+$u-space-1: $space-1;
+$u-space-2: $space-2;
+$u-space-3: $space-3;
+$u-space-4: $space-4;
+$u-space-5: $space-6;
+$u-font-base: $font-base;
+$u-font-family: $font-body;
+$u-color-bg: $color-surface;
+$u-color-text: $color-text;
+$u-color-accent: $color-primary;
+$u-color-muted: $color-muted;

@@ -1,4 +1,29 @@
-// _grid.scss
-@use "../abstracts/mixins" as *;
+@use "../abstracts" as *;
 
-.container { @include container(); }
+.container {
+  @include container;
+}
+
+.catalog__list {
+  @include row($gutter-sm);
+
+  row-gap: $space-6;
+
+  @include media-up(md) {
+    @include row($gutter-md);
+  }
+}
+
+:where(.catalog__list) > li {
+  @include col(12, $grid-columns, $gutter-sm);
+
+  min-width: 0;
+
+  @include media-up(md) {
+    @include col(6, $grid-columns, $gutter-md);
+  }
+
+  @include media-up(lg) {
+    @include col(4, $grid-columns, $gutter-md);
+  }
+}

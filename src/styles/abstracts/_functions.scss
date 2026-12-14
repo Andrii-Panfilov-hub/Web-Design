@@ -1,6 +1,23 @@
-// _functions.scss
 @use "sass:math";
+@use "sass:color";
+@use "variables" as v;
 
-@function rem($px, $base: 16) {
+@function rem($px, $base: v.$font-base) {
+  @if math.is-unitless($px) {
+    $px: $px * 1px;
+  }
+
+  @if math.is-unitless($base) {
+    $base: $base * 1px;
+  }
+
   @return math.div($px, $base) * 1rem;
+}
+
+@function tint($c, $amount) {
+  @return color.mix(white, $c, $amount);
+}
+
+@function shade($c, $amount) {
+  @return color.mix(black, $c, $amount);
 }

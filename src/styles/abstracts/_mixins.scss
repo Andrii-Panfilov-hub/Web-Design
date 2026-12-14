@@ -1,21 +1,77 @@
-// _mixins.scss
-@mixin container($max: 1200px) {
+@use "sass:math";
+@use "sass:map";
+@use "variables" as v;
+
+@mixin media-up($breakpoint) {
+  $value: map.get(v.$breakpoints, $breakpoint);
+
+  @if not $value {
+    @error "Unknown breakpoint: #{$breakpoint}";
+  }
+
+  @media (min-width: $value) {
+    @content;
+  }
+}
+
+@mixin container($max: v.$container-max) {
   width: 100%;
   max-width: $max;
   margin-inline: auto;
-  padding-inline: 16px;
+  padding-inline: v.$gutter-sm;
+
+  @include media-up(md) {
+    padding-inline: v.$gutter-md;
+  }
 }
 
-@mixin flex-center($gap: 8px) {
+@mixin flex($direction: row, $justify: flex-start, $align: stretch, $gap: 0) {
   display: flex;
-  align-items: center;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
   gap: $gap;
 }
 
+@mixin grid($columns: 1, $gap: v.$gutter-sm) {
+  display: grid;
+  grid-template-columns: repeat($columns, minmax(0, 1fr));
+  gap: $gap;
+}
+
+@mixin text-style($size, $line-height: 1.5, $weight: 400) {
+  font-size: $size;
+  line-height: $line-height;
+  font-weight: $weight;
+}
+
+@mixin row($gutter: v.$gutter-md) {
+  display: flex;
+  flex-wrap: wrap;
+  margin-inline: math.div($gutter, -2);
+}
+
+@mixin col($span, $total: v.$grid-columns, $gutter: v.$gutter-md) {
+  $width: math.percentage(math.div($span, $total));
+
+  flex: 0 0 $width;
+  max-width: $width;
+  padding-inline: math.div($gutter, 2);
+}
+
+@mixin transition($properties...) {
+  transition-property: $properties;
+  transition-duration: map.get(v.$duration, base);
+  transition-timing-function: v.$easing;
+}
+
+// Starter template compatibility
+@mixin flex-center($gap: v.$space-2) {
+  @include flex(row, flex-start, center, $gap);
+}
+
 @mixin respond($breakpoint) {
-  @if $breakpoint == md {
-    @media (min-width: 768px) { @content; }
-  } @else if $breakpoint == lg {
-    @media (min-width: 1280px) { @content; }
+  @include media-up($breakpoint) {
+    @content;
   }
 }

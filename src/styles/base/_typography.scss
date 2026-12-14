@@ -1,6 +1,55 @@
-// _typography.scss
-@use "../abstracts/functions" as *;
+@use "../abstracts" as *;
 
-h1 { font-size: rem(32); }
-h2 { font-size: rem(24); }
-p  { font-size: rem(16); line-height: 1.6; }
+html {
+  font-size: $font-base;
+}
+
+body {
+  font-family: $font-body;
+
+  @include text-style(rem(16), 1.5);
+}
+
+h1,
+h2 {
+  font-family: $font-heading;
+}
+
+h1 {
+  @include text-style(rem($font-h1-mobile), 1.2857, 700);
+
+  @include media-up(lg) {
+    @include text-style(rem($font-h1-desktop), 1.25, 700);
+  }
+}
+
+h2 {
+  @include text-style(rem($font-h2-mobile), 1.2727, 700);
+
+  @include media-up(lg) {
+    @include text-style(rem($font-h2-desktop), 1.3333, 700);
+  }
+}
+
+h3 {
+  font-family: $font-body;
+
+  @include text-style(rem($font-h3-mobile), 1.3333, 600);
+
+  @include media-up(lg) {
+    @include text-style(rem($font-h3-desktop), 1.4, 600);
+  }
+}
+
+p {
+  line-height: 1.5;
+}
+
+small {
+  @include text-style(rem($font-caption), 1.5385);
+}
+
+:focus-visible {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}

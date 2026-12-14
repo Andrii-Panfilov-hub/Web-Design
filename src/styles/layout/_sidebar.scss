@@ -1,0 +1,36 @@
+@use "../abstracts" as *;
+
+.filters {
+  @include flex(column, flex-start, stretch, $space-6);
+
+  min-width: 0;
+  padding: $space-5;
+  border: 1px solid $color-surface-alt;
+  border-radius: $radius-lg;
+  background: $color-surface-alt;
+
+  &__form {
+    @include flex(column, flex-start, stretch, $space-6);
+  }
+
+  &__group {
+    @include flex(column, flex-start, stretch, $space-3);
+  }
+}
+
+:where(.filters__group) legend {
+  @include text-style(rem(16), 1.5, 600);
+
+  margin-bottom: $space-3;
+}
+
+:where(.filters__group) label {
+  @include flex(row, flex-start, center, $space-2);
+  @include text-style(rem(14), 1.5);
+
+  cursor: pointer;
+}
+
+:where(.filters__group) input {
+  flex-shrink: 0;
+}

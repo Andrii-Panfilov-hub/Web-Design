@@ -1,0 +1,44 @@
+@use "../abstracts" as *;
+
+:where(.enrollment-form__field, .catalog__controls) :where(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: rem(44);
+  padding: $space-3 $space-4;
+  border: 1px solid $color-muted;
+  border-radius: $radius-md;
+  background: $color-white;
+  color: $color-text;
+
+  @include text-style(rem(16), 1.5);
+}
+
+input::placeholder {
+  color: $color-muted;
+}
+
+input[type="checkbox"] {
+  width: rem(18);
+  height: rem(18);
+  margin: 0;
+  accent-color: $color-primary;
+  cursor: pointer;
+}
+
+.enrollment-form__field {
+  @include flex(column, flex-start, stretch, $space-2);
+
+  label {
+    font-weight: 500;
+  }
+}
+
+.enrollment-form__confirmation {
+  @include flex(row, flex-start, flex-start, $space-3);
+}
+
+:where(#email-hint) {
+  @include text-style(rem($font-caption), 1.5);
+
+  color: $color-muted;
+}

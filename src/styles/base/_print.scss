@@ -1,0 +1,49 @@
+@use "../abstracts" as *;
+
+@media print {
+  .header,
+  .footer,
+  .nav,
+  .filters,
+  .skip-link,
+  .hero__actions,
+  .catalog__controls,
+  .course-card__button,
+  .course-summary__button,
+  .enrollment-form__button {
+    display: none;
+  }
+
+  body {
+    background: $color-white;
+    color: $color-black;
+    font-size: 11pt;
+  }
+
+  .home,
+  .courses,
+  .course-details,
+  .enrollment {
+    max-width: none;
+    padding: 0;
+  }
+
+  .courses__layout,
+  .course__layout,
+  .enrollment__layout {
+    display: block;
+  }
+
+  .course-card,
+  .course-summary,
+  .enrollment-summary,
+  .category-card,
+  tr {
+    break-inside: avoid;
+  }
+
+  a:where([href^="http"])::after {
+    font-size: 9pt;
+    content: " (" attr(href) ")";
+  }
+}

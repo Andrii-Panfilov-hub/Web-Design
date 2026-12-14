@@ -1,0 +1,73 @@
+@use "../abstracts" as *;
+
+.courses {
+  @include container;
+  @include flex(column, flex-start, stretch, $space-8);
+
+  padding-block: $space-8;
+
+  @include media-up(lg) {
+    padding-block: $space-12;
+  }
+
+  &__intro {
+    @include flex(column, flex-start, stretch, $space-3);
+  }
+
+  &__layout {
+    @include grid(1, $space-6);
+
+    align-items: start;
+
+    @include media-up(lg) {
+      grid-template-columns: rem(264) minmax(0, 1fr);
+      gap: $gutter-md;
+    }
+  }
+}
+
+:where(.courses__intro) p {
+  color: $color-muted;
+}
+
+.catalog {
+  @include flex(column, flex-start, stretch, $space-6);
+
+  min-width: 0;
+
+  &__controls {
+    @include flex(column, flex-start, stretch, $space-3);
+
+    @include media-up(md) {
+      @include grid(2, $space-3);
+
+      align-items: center;
+      grid-template-columns: auto minmax(0, 1fr);
+    }
+
+    @include media-up(lg) {
+      grid-template-columns: auto minmax(0, 1fr)
+                             auto minmax(0, 1fr) auto;
+    }
+  }
+
+  &__count {
+    @include text-style(rem(14), 1.5);
+
+    color: $color-muted;
+  }
+}
+
+:where(.catalog__controls) label {
+  @include text-style(rem(14), 1.5, 500);
+}
+
+:where(.catalog__controls) button {
+  @include media-up(md) {
+    grid-column: 2;
+  }
+
+  @include media-up(lg) {
+    grid-column: auto;
+  }
+}

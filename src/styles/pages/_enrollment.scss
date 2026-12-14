@@ -1,0 +1,130 @@
+@use "../abstracts" as *;
+
+.enrollment {
+  @include container;
+  @include flex(column, flex-start, stretch, $space-6);
+
+  padding-block: $space-8;
+
+  @include media-up(lg) {
+    padding-block: $space-12;
+  }
+
+  &__back {
+    @include text-style(rem(14), 1.5, 600);
+
+    align-self: flex-start;
+    color: $color-primary;
+    text-decoration: underline;
+  }
+
+  &__intro {
+    @include flex(column, flex-start, stretch, $space-3);
+  }
+
+  &__layout {
+    @include grid(1, $space-6);
+
+    align-items: start;
+
+    @include media-up(lg) {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+  }
+}
+
+:where(.enrollment__intro) p {
+  color: $color-muted;
+}
+
+.enrollment-form {
+  @include flex(column, flex-start, stretch, $space-6);
+
+  min-width: 0;
+  padding: $space-4;
+  border: 1px solid $color-surface-alt;
+  border-radius: $radius-lg;
+  background: $color-white;
+
+  @include media-up(md) {
+    padding: $space-8;
+  }
+
+  &__form {
+    @include flex(column, flex-start, stretch, $space-6);
+  }
+
+  &__group {
+    @include flex(column, flex-start, stretch, $space-5);
+  }
+
+  &__confirmation {
+    @include text-style(rem(14), 1.5);
+  }
+
+  &__button {
+    width: 100%;
+  }
+}
+
+:where(.enrollment-form__group) legend {
+  @include text-style(rem(18), 1.5, 600);
+
+  margin-bottom: $space-4;
+}
+
+:where(.enrollment-form__confirmation) input {
+  flex-shrink: 0;
+}
+
+.enrollment-summary {
+  @include flex(column, flex-start, stretch, $space-4);
+
+  min-width: 0;
+  padding: $space-4;
+  border: 1px solid $color-surface-alt;
+  border-radius: $radius-lg;
+  background: $color-white;
+
+  @include media-up(md) {
+    padding: $space-6;
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: $radius-md;
+  }
+
+  &__details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: $space-4;
+  }
+
+  &__total {
+    @include flex(row, space-between, center, $space-2);
+    @include text-style(rem(20), 1.4, 600);
+
+    padding-top: $space-4;
+    border-top: 1px solid $color-surface-alt;
+    color: $color-primary;
+  }
+}
+
+:where(.enrollment-summary__details) dt {
+  color: $color-muted;
+}
+
+:where(.enrollment-summary__details) dd {
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+:where(.enrollment-summary) p:not(.enrollment-summary__total) {
+  @include text-style(rem(14), 1.5);
+
+  color: $color-muted;
+}

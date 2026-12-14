@@ -1,0 +1,180 @@
+@use "../abstracts" as *;
+
+.course-details {
+  @include container;
+  @include flex(column, flex-start, stretch, $space-6);
+
+  padding-block: $space-8;
+
+  @include media-up(lg) {
+    padding-block: $space-12;
+  }
+}
+
+.breadcrumbs {
+  @include text-style(rem(14), 1.5);
+
+  color: $color-muted;
+
+  &__list {
+    @include flex(row, flex-start, center, $space-2);
+
+    flex-wrap: wrap;
+  }
+}
+
+:where(.breadcrumbs__list) li + li::before {
+  margin-right: $space-2;
+  content: "/";
+}
+
+:where(.breadcrumbs__list) a {
+  color: $color-primary;
+}
+
+.course {
+  @include flex(column, flex-start, stretch, $space-8);
+
+  &__header {
+    @include flex(column, flex-start, stretch, $space-4);
+  }
+
+  &__category {
+    @include text-style(rem(14), 1.5, 500);
+
+    color: $color-primary;
+  }
+
+  &__description {
+    color: $color-muted;
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: $radius-lg;
+  }
+
+  &__layout {
+    @include grid(1, $space-6);
+
+    align-items: start;
+
+    @include media-up(lg) {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+  }
+
+  &__content {
+    @include flex(column, flex-start, stretch, $space-8);
+
+    min-width: 0;
+  }
+
+  &__back {
+    @include text-style(rem(14), 1.5, 600);
+
+    align-self: flex-start;
+    color: $color-primary;
+    text-decoration: underline;
+  }
+}
+
+.course-about,
+.learning-outcomes,
+.curriculum {
+  @include flex(column, flex-start, stretch, $space-4);
+}
+
+.learning-outcomes {
+  &__list {
+    @include flex(column, flex-start, stretch, $space-3);
+  }
+}
+
+:where(.learning-outcomes__list) > li {
+  position: relative;
+  padding-left: $space-6;
+
+  &::before {
+    position: absolute;
+    left: 0;
+    color: $color-primary;
+    content: "✓";
+  }
+}
+
+.curriculum {
+  &__table {
+    @include text-style(rem(14), 1.5);
+
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background: $color-white;
+  }
+}
+
+:where(.curriculum__table) caption {
+  padding-bottom: $space-3;
+  color: $color-muted;
+  text-align: left;
+}
+
+:where(.curriculum__table) th,
+:where(.curriculum__table) td {
+  padding: $space-2;
+  border: 1px solid $color-surface-alt;
+  text-align: left;
+  overflow-wrap: anywhere;
+
+  @include media-up(md) {
+    padding: $space-4;
+  }
+}
+
+:where(.curriculum__table) thead,
+:where(.curriculum__table) tfoot {
+  background: $color-surface-alt;
+}
+
+:where(.curriculum__table) th:first-child {
+  width: 50%;
+}
+
+.course-summary {
+  @include flex(column, flex-start, stretch, $space-6);
+
+  min-width: 0;
+  padding: $space-6;
+  border: 1px solid $color-surface-alt;
+  border-radius: $radius-lg;
+  background: $color-white;
+
+  &__price {
+    @include text-style(rem(32), 1.25, 700);
+
+    color: $color-primary;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: $space-4;
+  }
+
+  &__button {
+    width: 100%;
+  }
+}
+
+:where(.course-summary__list) dt {
+  color: $color-muted;
+}
+
+:where(.course-summary__list) dd {
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
