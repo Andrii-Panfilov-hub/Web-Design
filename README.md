@@ -293,8 +293,7 @@ vite.config.js
 package.json
 package-lock.json
 README.md
-DEVLOG.md
-Prompts.md
+
 ```
 
 ## Code quality
