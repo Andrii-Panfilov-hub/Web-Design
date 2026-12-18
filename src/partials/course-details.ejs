@@ -1,0 +1,116 @@
+<main class="course-details" id="details-main" <% if (isHidden) { %>hidden<% } %>>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol class="breadcrumbs__list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="<%= backHref %>">Courses</a></li>
+      <li aria-current="page" data-course="breadcrumb">Course</li>
+    </ol>
+  </nav>
+
+  <div class="course-details__status" role="status"></div>
+
+  <div id="course-content" hidden>
+    <article class="course">
+      <header class="course__header">
+        <p class="course__category" data-course="category"></p>
+        <h1 data-course="title"></h1>
+        <p class="course__description" data-course="description"></p>
+
+        <div id="course-picture"></div>
+      </header>
+
+      <div class="course__layout">
+        <div class="course__content">
+          <section class="course-about" aria-labelledby="about-title">
+            <h2 id="about-title">About this course</h2>
+            <p data-course="instructor"></p>
+            <p data-course="rating"></p>
+            <p data-course="published"></p>
+          </section>
+
+          <section class="learning-outcomes" aria-labelledby="outcomes-title">
+            <h2 id="outcomes-title">What you will learn</h2>
+            <ul class="learning-outcomes__list" id="course-outcomes"></ul>
+          </section>
+
+          <section class="curriculum" aria-labelledby="curriculum-title">
+            <h2 id="curriculum-title">Course curriculum</h2>
+            <p data-course="modules"></p>
+
+            <table class="curriculum__table">
+              <caption>Course modules and duration</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Module</th>
+                  <th scope="col">Lessons</th>
+                  <th scope="col">Duration</th>
+                </tr>
+              </thead>
+
+              <tbody id="course-curriculum"></tbody>
+
+              <tfoot>
+                <tr>
+                  <th scope="row">Total</th>
+                  <td data-course="lessons"></td>
+                  <td data-course="duration"></td>
+                </tr>
+              </tfoot>
+            </table>
+          </section>
+
+          <section class="course-about" aria-labelledby="reviews-title">
+            <h2 id="reviews-title">Student reviews</h2>
+            <ul class="learning-outcomes__list" id="course-reviews"></ul>
+          </section>
+
+          <a href="<%= backHref %>" class="course__back">Back to courses</a>
+        </div>
+
+        <aside class="course-summary" aria-labelledby="summary-title">
+          <h2 id="summary-title">Course information</h2>
+
+          <p class="course-summary__price">
+            <strong data-course="price"></strong>
+          </p>
+
+          <dl class="course-summary__list">
+            <dt>Level</dt>
+            <dd data-course="level"></dd>
+
+            <dt>Duration</dt>
+            <dd data-course="summary-duration"></dd>
+
+            <dt>Lessons</dt>
+            <dd data-course="summary-lessons"></dd>
+
+            <dt>Format</dt>
+            <dd data-course="format"></dd>
+
+            <dt>Language</dt>
+            <dd data-course="language"></dd>
+
+            <dt>Likes</dt>
+            <dd data-course="likes" aria-live="polite"></dd>
+          </dl>
+
+          <button
+          class="course-summary__like"
+          id="course-like"
+          type="button"
+          aria-pressed="false"
+          >
+            Like course
+          </button>
+
+          <p class="course-summary__like-status"
+             id="like-status"
+             role="status"></p>
+
+
+          <a class="course-summary__button" id="course-enroll">Enroll now</a>
+        </aside>
+      </div>
+    </article>
+  </div>
+</main>

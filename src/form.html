@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Enroll in an online IT course." />
   <title>Enrollment | Course School</title>
-    <link rel="stylesheet" href="./styles/main.scss" />
+  <link rel="stylesheet" href="./styles/main.scss" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -13,7 +13,7 @@
   <%- include("partials/header", { active: "enrollment" }) %>
 
   <main class="enrollment" id="main">
-    <a href="details.html" class="enrollment__back">Back to course</a>
+    <a href="list.html#/list" class="enrollment__back">Back to courses</a>
 
     <section class="enrollment__intro">
       <h1>Course enrollment</h1>
@@ -26,7 +26,8 @@
 
         <form class="enrollment-form__form"
               action="/topic5/enrollments"
-              method="post">
+              method="post"
+              novalidate>
 
           <fieldset class="enrollment-form__group">
             <legend class="mb-4">Personal information</legend>
@@ -41,8 +42,12 @@
                 autocomplete="given-name"
                 minlength="2"
                 maxlength="60"
+                pattern="[\p{L}\p{M} '\u2019\-]+"
+                aria-describedby="first-name-error"
+                aria-invalid="false"
                 required
               />
+              <p class="enrollment-form__error" id="first-name-error" hidden></p>
             </div>
 
             <div class="enrollment-form__field">
@@ -55,8 +60,12 @@
                 autocomplete="family-name"
                 minlength="2"
                 maxlength="60"
+                pattern="[\p{L}\p{M} '\u2019\-]+"
+                aria-describedby="last-name-error"
+                aria-invalid="false"
                 required
               />
+              <p class="enrollment-form__error" id="last-name-error" hidden></p>
             </div>
 
             <div class="enrollment-form__field">
@@ -67,12 +76,15 @@
                 name="email"
                 placeholder="you@example.com"
                 autocomplete="email"
-                aria-describedby="email-hint"
+                maxlength="254"
+                aria-describedby="email-hint email-error"
+                aria-invalid="false"
                 required
               />
               <p id="email-hint">
-                We will send the confirmation to this address.
+                Enter an email address for this demo enrollment.
               </p>
+              <p class="enrollment-form__error" id="email-error" hidden></p>
             </div>
           </fieldset>
 
@@ -81,24 +93,29 @@
 
             <div class="enrollment-form__field">
               <label for="course">Select a course</label>
-              <select id="course" name="course" required>
+              <select id="course"
+                      name="course"
+                      aria-describedby="course-error"
+                      aria-invalid="false"
+                      required>
                 <option value="">Select a course</option>
-                <% courses.forEach(course => { %>
-                  <option value="<%= course.id %>"<% if (course.id === "frontend") { %> selected<% } %>>
-                    <%= course.title %>
-                  </option>
-                <% }); %>
               </select>
+              <p class="enrollment-form__error" id="course-error" hidden></p>
             </div>
 
             <div class="enrollment-form__field">
               <label for="experience">Your experience</label>
-              <select id="experience" name="experience" required>
+              <select id="experience"
+                      name="experience"
+                      aria-describedby="experience-error"
+                      aria-invalid="false"
+                      required>
                 <option value="">Select your experience</option>
                 <option value="beginner">Beginner</option>
                 <option value="intermediate">Intermediate</option>
                 <option value="advanced">Advanced</option>
               </select>
+              <p class="enrollment-form__error" id="experience-error" hidden></p>
             </div>
           </fieldset>
 
@@ -108,12 +125,16 @@
               id="confirmation"
               name="confirmation"
               value="yes"
+              aria-describedby="confirmation-error"
+              aria-invalid="false"
               required
             />
             <label for="confirmation">
               I confirm that the provided information is correct.
             </label>
           </div>
+
+          <p class="enrollment-form__error" id="confirmation-error" hidden></p>
 
           <p>This is a demo enrollment form. No payment is required.</p>
 
@@ -124,61 +145,50 @@
           >
             Confirm enrollment
           </button>
+
+          <div class="enrollment-form__status"
+               id="enrollment-status"
+               role="status"></div>
         </form>
       </section>
 
       <aside class="enrollment-summary is-sliding" aria-labelledby="summary-title">
         <h2 id="summary-title">Course summary</h2>
 
-        <picture>
-          <source type="image/webp"
-                  srcset="./assets/img/frontend-400.webp 400w,
-                          ./assets/img/frontend-800.webp 800w,
-                          ./assets/img/frontend-1200.webp 1200w"
-                  sizes="(min-width: 1280px) 384px,
-                         (min-width: 768px) 45vw,
-                         calc(100vw - 32px)" />
-          <img
-            class="enrollment-summary__image"
-            src="./assets/img/frontend-400.jpg"
-            srcset="./assets/img/frontend-400.jpg 400w,
-                    ./assets/img/frontend-800.jpg 800w,
-                    ./assets/img/frontend-1200.jpg 1200w"
-            sizes="(min-width: 1280px) 384px,
-                   (min-width: 768px) 45vw,
-                   calc(100vw - 32px)"
-            alt=""
-            width="400"
-            height="267"
-            loading="lazy"
-          />
-        </picture>
+        <p id="summary-placeholder">Select a course to view its details.</p>
 
-        <h3>Frontend Development</h3>
-        <p>Development / Beginner</p>
+        <div class="enrollment-summary__content" id="summary-content" hidden>
+          <div id="summary-picture"></div>
 
-        <dl class="enrollment-summary__details">
-          <dt>Duration</dt>
-          <dd>24 hours</dd>
+          <h3 data-summary="title"></h3>
+          <p data-summary="category"></p>
 
-          <dt>Lessons</dt>
-          <dd>18 lessons</dd>
+          <dl class="enrollment-summary__details">
+            <dt>Duration</dt>
+            <dd data-summary="duration"></dd>
 
-          <dt>Format</dt>
-          <dd>Online</dd>
+            <dt>Lessons</dt>
+            <dd data-summary="lessons"></dd>
 
-          <dt>Course price</dt>
-          <dd>$59</dd>
-        </dl>
+            <dt>Format</dt>
+            <dd data-summary="format"></dd>
 
-        <p class="enrollment-summary__total">
-          Total: <strong>$59</strong>
-        </p>
-        <p>No payment is required at this stage.</p>
+            <dt>Course price</dt>
+            <dd data-summary="price"></dd>
+          </dl>
+
+          <p class="enrollment-summary__total">
+            Total: <strong data-summary="total"></strong>
+          </p>
+
+          <p>No payment is required at this stage.</p>
+        </div>
       </aside>
     </div>
   </main>
 
   <%- include("partials/footer") %>
+
+  <script type="module" src="./js/enrollment-page.js"></script>
 </body>
 </html>

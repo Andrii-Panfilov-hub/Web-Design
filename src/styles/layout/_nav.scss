@@ -50,3 +50,7 @@
     transform: translateY(0);
   }
 }
+
+:where(.nav__list)[hidden] {
+  display: none;
+}

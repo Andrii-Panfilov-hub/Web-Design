@@ -128,3 +128,29 @@
 
   color: $color-muted;
 }
+
+.enrollment-form {
+  --validation-error: #9c2638;
+}
+
+.enrollment-form__error {
+  color: var(--validation-error);
+  font-size: rem(14);
+}
+
+:where(.enrollment-form) [aria-invalid="true"] {
+  border-color: var(--validation-error);
+  outline: 1px solid var(--validation-error);
+}
+
+.enrollment-summary__content {
+  @include flex(column, flex-start, stretch, $space-3);
+}
+
+:where(.enrollment-summary__content, .enrollment-form__error)[hidden] {
+  display: none;
+}
+
+:where(.enrollment-form__status):empty {
+  display: none;
+}

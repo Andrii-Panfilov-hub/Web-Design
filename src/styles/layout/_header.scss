@@ -42,9 +42,10 @@
     border-radius: $radius-md;
     background: transparent;
     color: $color-primary;
+    cursor: pointer;
 
-    &:where(:disabled) {
-      cursor: not-allowed;
+    &:where([hidden]) {
+       display: none;
     }
 
     @include media-up(md) {

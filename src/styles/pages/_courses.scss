@@ -71,3 +71,37 @@
     grid-column: auto;
   }
 }
+
+.catalog__pagination {
+  @include flex(row, center, center, $space-3);
+
+  flex-wrap: wrap;
+}
+
+:where(.catalog__pagination, .catalog__status):empty {
+  display: none;
+}
+
+:where(.catalog__pagination, .catalog__status) button {
+  padding: $space-2 $space-3;
+  border: 1px solid currentcolor;
+  border-radius: rem(6);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+:where(.catalog__pagination) button[aria-current="page"] {
+  border-width: 2px;
+  font-weight: 700;
+}
+
+:where(.catalog__pagination) button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.catalog__status {
+  color: $color-muted;
+}

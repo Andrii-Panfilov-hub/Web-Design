@@ -178,3 +178,36 @@
   text-align: right;
   overflow-wrap: anywhere;
 }
+
+:where(.course-details, .courses)[hidden] {
+  display: none;
+}
+
+:where(.course-details__status):empty {
+  display: none;
+}
+
+.course-summary__like {
+  padding: $space-3;
+  border: 1px solid currentcolor;
+  border-radius: rem(6);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+:where(.course-summary__like)[aria-pressed="true"] {
+  border-color: $color-primary;
+  background: $color-primary;
+  color: $color-white;
+}
+
+:where(.course-summary__like):disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+:where(.course-summary__like-status):empty {
+  display: none;
+}

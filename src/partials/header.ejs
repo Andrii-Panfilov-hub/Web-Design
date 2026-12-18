@@ -1,21 +1,30 @@
 <header class="header">
   <nav class="nav" aria-label="Main navigation">
     <a href="index.html" class="header__logo">course school</a>
-    <ul class="nav__list">
+
+    <ul class="nav__list" id="main-navigation">
       <li>
         <a href="index.html"<% if (active === "home") { %> aria-current="page"<% } %> data-i18n="common.home">Home</a>
       </li>
       <li>
-        <a href="list.html"<% if (active === "courses") { %> aria-current="page"<% } %> data-i18n="common.courses">Courses</a>
+        <a href="list.html#/list"<% if (active === "courses") { %> aria-current="page"<% } %> data-i18n="common.courses">Courses</a>
       </li>
       <li>
         <a href="form.html"<% if (active === "enrollment") { %> aria-current="page"<% } %> data-i18n="common.enrollment">Enrollment</a>
       </li>
     </ul>
   </nav>
-  <a href="list.html" class="header__button" data-i18n="common.browseCourses">Browse courses</a>
-  <button class="header__burger" type="button"
-          aria-label="Open menu" aria-expanded="false" disabled>
+
+  <a href="list.html#/list" class="header__button" data-i18n="common.browseCourses">Browse courses</a>
+
+  <button
+    class="header__burger"
+    type="button"
+    aria-label="Open menu"
+    aria-controls="main-navigation"
+    aria-expanded="false"
+    hidden
+  >
     <span aria-hidden="true">&#9776;</span>
   </button>
 </header>

@@ -1,4 +1,6 @@
-package-lock.json
 node_modules/
 dist/
 .idea/
+.env
+.env.*
+!.env.example

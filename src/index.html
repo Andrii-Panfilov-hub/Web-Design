@@ -53,7 +53,7 @@
       </div>
     </section>
 
-    <section class="categories is-appearing">
+    <section class="categories is-appearing" aria-labelledby="categories-title">
       <h2 id="categories-title">Explore by category</h2>
 
       <div class="categories__list">
@@ -89,16 +89,12 @@
         <p><a href="list.html">View all courses</a></p>
       </div>
 
-      <ul class="courses-preview__list">
-        <% courses.slice(0, 3).forEach(course => { %>
-          <li>
-            <%- include("partials/card", {
-              course: course,
-              sizes: "(min-width: 1280px) 384px, (min-width: 768px) 45vw, calc(100vw - 32px)"
-            }) %>
-          </li>
-        <% }); %>
-      </ul>
+      <div class="courses-preview__status"
+         id="popular-status"
+         role="status"
+         hidden></div>
+
+      <ul class="courses-preview__list" aria-busy="false"></ul>
     </section>
 
     <section class="how-it-works" id="how-it-works" aria-labelledby="how-it-works-title">
@@ -121,6 +117,9 @@
     </section>
   </main>
 
+  <%- include("partials/card") %>
   <%- include("partials/footer") %>
+<script type="module" src="./js/home-page.js"></script>
+
 </body>
 </html>

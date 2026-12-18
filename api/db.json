@@ -259,59 +259,1983 @@
   "t5_courses": [
     {
       "id": 1,
-      "title": "JS for Beginners",
+      "slug": "frontend",
+      "title": "Frontend Development",
       "categoryId": 1,
+      "category": "Development",
       "instructorId": 1,
-      "rating": 4.6,
-      "price": 29
+      "level": "Beginner",
+      "description": "Learn HTML, CSS and JavaScript from scratch.",
+      "hours": 24,
+      "lessons": 18,
+      "price": 59,
+      "rating": 4.8,
+      "likes": 249,
+      "publishedAt": "2026-01-12",
+      "cover": "frontend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Create semantic HTML pages.",
+        "Style websites using CSS.",
+        "Build responsive layouts.",
+        "Understand JavaScript fundamentals.",
+        "Work with the DOM and browser events.",
+        "Build a complete frontend project."
+      ],
+      "curriculum": [
+        {
+          "title": "Introduction to web development",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "HTML and semantic structure",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "CSS and responsive design",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "JavaScript fundamentals",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "DOM and browser events",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Final frontend project",
+          "lessons": 3,
+          "hours": 5
+        }
+      ]
     },
     {
       "id": 2,
-      "title": "CSS Mastery",
-      "categoryId": 1,
+      "slug": "python",
+      "title": "Python Fundamentals",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 5,
+      "level": "Beginner",
+      "description": "Learn Python and solve real programming problems.",
+      "hours": 32,
+      "lessons": 24,
+      "price": 79,
+      "rating": 4.7,
+      "likes": 232,
+      "publishedAt": "2026-01-22",
+      "cover": "python",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Write Python programs using functions and collections.",
+        "Read and process files safely.",
+        "Build a small command-line application."
+      ],
+      "curriculum": [
+        {
+          "title": "Python setup and syntax",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Conditions and loops",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Collections and strings",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Functions and modules",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Files and error handling",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Practical Python project",
+          "lessons": 4,
+          "hours": 5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "ui-ux",
+      "title": "UI/UX Design",
+      "categoryId": 3,
+      "category": "Design",
       "instructorId": 2,
+      "level": "Intermediate",
+      "description": "Create accessible and user-friendly interfaces in Figma.",
+      "hours": 20,
+      "lessons": 16,
+      "price": 69,
       "rating": 4.8,
-      "price": 19
+      "likes": 218,
+      "publishedAt": "2026-02-01",
+      "cover": "ui-ux",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Translate user needs into wireframes.",
+        "Create reusable Figma components.",
+        "Test and refine an interactive prototype."
+      ],
+      "curriculum": [
+        {
+          "title": "UX principles",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "User research",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Information architecture",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Wireframes",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Visual design and components",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Interactive prototype",
+          "lessons": 2,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "backend",
+      "title": "Backend Development",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 3,
+      "level": "Intermediate",
+      "description": "Build server-side applications and REST APIs.",
+      "hours": 36,
+      "lessons": 28,
+      "price": 89,
+      "rating": 4.6,
+      "likes": 187,
+      "publishedAt": "2026-02-11",
+      "cover": "backend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 225,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Design REST endpoints.",
+        "Connect a server to a database.",
+        "Validate requests and test API behavior."
+      ],
+      "curriculum": [
+        {
+          "title": "Server-side architecture",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "HTTP and routing",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "REST endpoints",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Database integration",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Authentication and validation",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "API testing and deployment",
+          "lessons": 4,
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "data-analytics",
+      "title": "Data Analytics",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 4,
+      "level": "Beginner",
+      "description": "Explore data with SQL and analytical tools.",
+      "hours": 22,
+      "lessons": 16,
+      "price": 49,
+      "rating": 4.5,
+      "likes": 174,
+      "publishedAt": "2026-02-21",
+      "cover": "data-analytics",
+      "widths": [
+        400,
+        800,
+        900
+      ],
+      "height": 222,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Clean and summarize datasets.",
+        "Query relational data with SQL.",
+        "Present findings using charts."
+      ],
+      "curriculum": [
+        {
+          "title": "Analytical questions",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Data cleaning",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "SQL queries",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Aggregations and joins",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Data visualization",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Analytics case study",
+          "lessons": 2,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "cybersecurity",
+      "title": "Cybersecurity Basics",
+      "categoryId": 4,
+      "category": "Cybersecurity",
+      "instructorId": 6,
+      "level": "Beginner",
+      "description": "Learn essential network and security concepts.",
+      "hours": 28,
+      "lessons": 20,
+      "price": 75,
+      "rating": 4.7,
+      "likes": 163,
+      "publishedAt": "2026-03-03",
+      "cover": "cybersecurity",
+      "widths": [
+        400,
+        600,
+        783
+      ],
+      "height": 200,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Recognize common security risks.",
+        "Apply basic access control principles.",
+        "Describe a defensive incident response workflow."
+      ],
+      "curriculum": [
+        {
+          "title": "Security principles",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Common threats",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Network fundamentals",
+          "lessons": 3,
+          "hours": 5
+        },
+        {
+          "title": "Access control",
+          "lessons": 3,
+          "hours": 5
+        },
+        {
+          "title": "Data protection",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Incident response basics",
+          "lessons": 3,
+          "hours": 4
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "javascript",
+      "title": "Modern JavaScript",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 1,
+      "level": "Intermediate",
+      "description": "Build interactive web applications using modern JavaScript, asynchronous code and ES modules.",
+      "hours": 30,
+      "lessons": 24,
+      "price": 69,
+      "rating": 4.8,
+      "likes": 156,
+      "publishedAt": "2026-03-13",
+      "cover": "frontend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Organize JavaScript into modules.",
+        "Handle asynchronous requests and failures.",
+        "Build a responsive interactive application."
+      ],
+      "curriculum": [
+        {
+          "title": "Modern syntax and objects",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Array transformations",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "ES modules",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Promises and async functions",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "DOM and Fetch API",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Browser application project",
+          "lessons": 4,
+          "hours": 5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "responsive-css",
+      "title": "Responsive Web Design",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 1,
+      "level": "Beginner",
+      "description": "Build flexible, accessible layouts with semantic HTML, CSS Grid and Flexbox.",
+      "hours": 18,
+      "lessons": 15,
+      "price": 0,
+      "rating": 4.6,
+      "likes": 148,
+      "publishedAt": "2026-03-23",
+      "cover": "frontend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Create mobile-first layouts.",
+        "Combine Grid and Flexbox.",
+        "Check keyboard and layout accessibility."
+      ],
+      "curriculum": [
+        {
+          "title": "Semantic HTML",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "CSS selectors and cascade",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Flexbox",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "CSS Grid",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Responsive breakpoints",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Accessible landing page",
+          "lessons": 2,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "react",
+      "title": "React Application Development",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 1,
+      "level": "Intermediate",
+      "description": "Create component-based interfaces with React, hooks, routing and API integration.",
+      "hours": 34,
+      "lessons": 26,
+      "price": 89,
+      "rating": 4.7,
+      "likes": 137,
+      "publishedAt": "2026-04-02",
+      "cover": "frontend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Create reusable React components.",
+        "Manage state and side effects.",
+        "Build a multi-view React application."
+      ],
+      "curriculum": [
+        {
+          "title": "JSX and components",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Props and state",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Hooks and effects",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Routing and forms",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "API integration",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Application project",
+          "lessons": 4,
+          "hours": 5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "node-express",
+      "title": "Node.js and Express APIs",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 3,
+      "level": "Intermediate",
+      "description": "Develop REST services with Node.js, Express, middleware and automated tests.",
+      "hours": 30,
+      "lessons": 24,
+      "price": 79,
+      "rating": 4.6,
+      "likes": 129,
+      "publishedAt": "2026-04-12",
+      "cover": "backend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 225,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Build Express routes and middleware.",
+        "Validate and persist API data.",
+        "Write integration tests for REST endpoints."
+      ],
+      "curriculum": [
+        {
+          "title": "Node.js runtime",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Express routing",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Middleware and errors",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Database access",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "API validation",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Integration testing",
+          "lessons": 4,
+          "hours": 5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "git",
+      "title": "Git and GitHub Essentials",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 7,
+      "level": "Beginner",
+      "description": "Learn version control, branches, pull requests and collaborative development workflows.",
+      "hours": 10,
+      "lessons": 12,
+      "price": 0,
+      "rating": 4.5,
+      "likes": 121,
+      "publishedAt": "2026-04-22",
+      "cover": "backend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 225,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Track changes with Git.",
+        "Resolve merge conflicts.",
+        "Review changes through pull requests."
+      ],
+      "curriculum": [
+        {
+          "title": "Repositories and commits",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Branches and merges",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Remote repositories",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Pull requests",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Conflict resolution",
+          "lessons": 2,
+          "hours": 1
+        },
+        {
+          "title": "Team workflow practice",
+          "lessons": 2,
+          "hours": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "java-spring",
+      "title": "Java and Spring Boot",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 3,
+      "level": "Intermediate",
+      "description": "Build structured Java web services using Spring Boot, dependency injection and persistence.",
+      "hours": 42,
+      "lessons": 32,
+      "price": 109,
+      "rating": 4.8,
+      "likes": 115,
+      "publishedAt": "2026-05-02",
+      "cover": "backend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 225,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Build Spring Boot REST services.",
+        "Use dependency injection and JPA.",
+        "Test service and controller layers."
+      ],
+      "curriculum": [
+        {
+          "title": "Java and object-oriented design",
+          "lessons": 6,
+          "hours": 7
+        },
+        {
+          "title": "Spring Boot setup",
+          "lessons": 6,
+          "hours": 7
+        },
+        {
+          "title": "Dependency injection",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "REST controllers",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "JPA and persistence",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "Testing a Spring service",
+          "lessons": 5,
+          "hours": 7
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "docker",
+      "title": "Docker and Containerization",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 7,
+      "level": "Intermediate",
+      "description": "Package applications in containers and run multi-service development environments.",
+      "hours": 20,
+      "lessons": 16,
+      "price": 59,
+      "rating": 4.7,
+      "likes": 108,
+      "publishedAt": "2026-05-12",
+      "cover": "backend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 225,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Build reproducible container images.",
+        "Configure volumes and networks.",
+        "Run a multi-service application using Compose."
+      ],
+      "curriculum": [
+        {
+          "title": "Container fundamentals",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Dockerfiles and images",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Volumes and networking",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Docker Compose",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Image security and size",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Containerized application",
+          "lessons": 2,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "cloud-devops",
+      "title": "Cloud and DevOps Foundations",
+      "categoryId": 1,
+      "category": "Development",
+      "instructorId": 7,
+      "level": "Advanced",
+      "description": "Explore delivery pipelines, cloud deployment, infrastructure basics and monitoring.",
+      "hours": 38,
+      "lessons": 28,
+      "price": 99,
+      "rating": 4.6,
+      "likes": 96,
+      "publishedAt": "2026-05-22",
+      "cover": "backend",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 225,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Explain common cloud service models.",
+        "Design a basic delivery pipeline.",
+        "Monitor a deployed application."
+      ],
+      "curriculum": [
+        {
+          "title": "Cloud service models",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "Linux and automation",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "CI pipelines",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Infrastructure as code",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Monitoring and logs",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Deployment project",
+          "lessons": 4,
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "sql",
+      "title": "SQL and Relational Databases",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 4,
+      "level": "Beginner",
+      "description": "Query relational databases, combine tables and design reliable schemas with PostgreSQL.",
+      "hours": 24,
+      "lessons": 20,
+      "price": 49,
+      "rating": 4.8,
+      "likes": 91,
+      "publishedAt": "2026-06-01",
+      "cover": "data-analytics",
+      "widths": [
+        400,
+        800,
+        900
+      ],
+      "height": 222,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Write SQL queries with joins.",
+        "Design tables with constraints.",
+        "Use transactions to preserve consistency."
+      ],
+      "curriculum": [
+        {
+          "title": "Relational models",
+          "lessons": 4,
+          "hours": 4
+        },
+        {
+          "title": "SELECT and filtering",
+          "lessons": 4,
+          "hours": 4
+        },
+        {
+          "title": "Joins",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Grouping and aggregates",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Constraints and transactions",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "SQL project",
+          "lessons": 3,
+          "hours": 4
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "pandas",
+      "title": "Data Analysis with Python",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 5,
+      "level": "Intermediate",
+      "description": "Clean, transform and visualize structured datasets using pandas and NumPy.",
+      "hours": 28,
+      "lessons": 22,
+      "price": 69,
+      "rating": 4.6,
+      "likes": 86,
+      "publishedAt": "2026-06-11",
+      "cover": "python",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Transform tabular data with pandas.",
+        "Handle missing values and joins.",
+        "Create informative visualizations."
+      ],
+      "curriculum": [
+        {
+          "title": "NumPy arrays",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "DataFrames and indexing",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Missing values",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Grouping and merging",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Visualization",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Data analysis project",
+          "lessons": 3,
+          "hours": 4
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "power-bi",
+      "title": "Power BI Essentials",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 4,
+      "level": "Beginner",
+      "description": "Create interactive reports, data models and business dashboards in Power BI.",
+      "hours": 22,
+      "lessons": 18,
+      "price": 59,
+      "rating": 4.7,
+      "likes": 79,
+      "publishedAt": "2026-06-21",
+      "cover": "data-analytics",
+      "widths": [
+        400,
+        800,
+        900
+      ],
+      "height": 222,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Transform data with Power Query.",
+        "Build basic DAX measures.",
+        "Design an interactive business report."
+      ],
+      "curriculum": [
+        {
+          "title": "Data import",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Power Query transformations",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Data models",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "DAX measures",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Report design",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Dashboard project",
+          "lessons": 3,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "machine-learning",
+      "title": "Machine Learning Fundamentals",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 5,
+      "level": "Intermediate",
+      "description": "Train and evaluate supervised learning models with scikit-learn.",
+      "hours": 36,
+      "lessons": 28,
+      "price": 89,
+      "rating": 4.8,
+      "likes": 74,
+      "publishedAt": "2026-07-01",
+      "cover": "python",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Prepare datasets for model training.",
+        "Train regression and classification models.",
+        "Evaluate results on held-out data."
+      ],
+      "curriculum": [
+        {
+          "title": "Machine learning workflow",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Feature preparation",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Regression",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Classification",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Model evaluation",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Model comparison project",
+          "lessons": 4,
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "statistics",
+      "title": "Statistics for Data Science",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 4,
+      "level": "Beginner",
+      "description": "Understand probability, descriptive statistics and basic statistical inference.",
+      "hours": 20,
+      "lessons": 16,
+      "price": 39,
+      "rating": 4.4,
+      "likes": 69,
+      "publishedAt": "2026-07-11",
+      "cover": "data-analytics",
+      "widths": [
+        400,
+        800,
+        900
+      ],
+      "height": 222,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Summarize data using descriptive statistics.",
+        "Interpret probability distributions.",
+        "Explain confidence intervals and hypothesis tests."
+      ],
+      "curriculum": [
+        {
+          "title": "Descriptive statistics",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Probability",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Distributions",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Sampling",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Confidence intervals",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Hypothesis testing",
+          "lessons": 2,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "data-engineering",
+      "title": "Data Engineering with Python",
+      "categoryId": 2,
+      "category": "Data Science",
+      "instructorId": 5,
+      "level": "Advanced",
+      "description": "Design data pipelines using batch processing, data validation and orchestration concepts.",
+      "hours": 40,
+      "lessons": 30,
+      "price": 109,
+      "rating": 4.6,
+      "likes": 64,
+      "publishedAt": "2026-07-21",
+      "cover": "python",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Design a batch data pipeline.",
+        "Validate transformed datasets.",
+        "Explain orchestration and retry strategies."
+      ],
+      "curriculum": [
+        {
+          "title": "Data pipeline architecture",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "Ingestion and formats",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "Transformations",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "Data quality",
+          "lessons": 5,
+          "hours": 7
+        },
+        {
+          "title": "Orchestration",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Pipeline project",
+          "lessons": 5,
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "figma",
+      "title": "Figma for Beginners",
+      "categoryId": 3,
+      "category": "Design",
+      "instructorId": 2,
+      "level": "Beginner",
+      "description": "Learn frames, auto layout, components and practical interface design in Figma.",
+      "hours": 12,
+      "lessons": 12,
+      "price": 0,
+      "rating": 4.7,
+      "likes": 59,
+      "publishedAt": "2026-07-31",
+      "cover": "ui-ux",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Organize frames and layers.",
+        "Build responsive components with auto layout.",
+        "Create a small mobile interface."
+      ],
+      "curriculum": [
+        {
+          "title": "Figma workspace",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Frames and grids",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Typography and color",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Auto layout",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Components",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Mobile screen project",
+          "lessons": 2,
+          "hours": 2
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "ux-research",
+      "title": "UX Research Methods",
+      "categoryId": 3,
+      "category": "Design",
+      "instructorId": 8,
+      "level": "Intermediate",
+      "description": "Plan user interviews, synthesize findings and validate product design decisions.",
+      "hours": 18,
+      "lessons": 14,
+      "price": 49,
+      "rating": 4.5,
+      "likes": 54,
+      "publishedAt": "2026-08-10",
+      "cover": "ui-ux",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Plan a small user research study.",
+        "Synthesize qualitative observations.",
+        "Communicate actionable design findings."
+      ],
+      "curriculum": [
+        {
+          "title": "Research questions",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Interview planning",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Usability testing",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Qualitative synthesis",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Personas and journeys",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Research report",
+          "lessons": 2,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "design-systems",
+      "title": "Design Systems in Figma",
+      "categoryId": 3,
+      "category": "Design",
+      "instructorId": 8,
+      "level": "Advanced",
+      "description": "Build scalable design systems using tokens, component variants and documentation.",
+      "hours": 26,
+      "lessons": 20,
+      "price": 79,
+      "rating": 4.8,
+      "likes": 51,
+      "publishedAt": "2026-08-20",
+      "cover": "ui-ux",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Define reusable design tokens.",
+        "Build consistent component variants.",
+        "Document component usage and accessibility."
+      ],
+      "curriculum": [
+        {
+          "title": "Design tokens",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Component architecture",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Variants and properties",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Responsive components",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Accessibility guidelines",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "System documentation",
+          "lessons": 3,
+          "hours": 4
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "interaction-design",
+      "title": "Interaction Design and Prototyping",
+      "categoryId": 3,
+      "category": "Design",
+      "instructorId": 8,
+      "level": "Intermediate",
+      "description": "Create realistic interaction flows, prototypes and feedback states for digital products.",
+      "hours": 20,
+      "lessons": 16,
+      "price": 59,
+      "rating": 4.6,
+      "likes": 47,
+      "publishedAt": "2026-08-30",
+      "cover": "ui-ux",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Map user interactions and states.",
+        "Prototype realistic interface flows.",
+        "Evaluate the clarity of interaction feedback."
+      ],
+      "curriculum": [
+        {
+          "title": "Interaction principles",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "User flows",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Feedback and states",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Prototype transitions",
+          "lessons": 3,
+          "hours": 3
+        },
+        {
+          "title": "Usability evaluation",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Interactive product prototype",
+          "lessons": 2,
+          "hours": 3
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "accessible-ui",
+      "title": "Accessible Interface Design",
+      "categoryId": 3,
+      "category": "Design",
+      "instructorId": 2,
+      "level": "Beginner",
+      "description": "Design inclusive interfaces with readable typography, contrast and keyboard-friendly patterns.",
+      "hours": 14,
+      "lessons": 12,
+      "price": 29,
+      "rating": 4.5,
+      "likes": 43,
+      "publishedAt": "2026-09-09",
+      "cover": "ui-ux",
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "height": 267,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Identify common accessibility barriers.",
+        "Evaluate visual contrast.",
+        "Design clear, accessible form and focus states."
+      ],
+      "curriculum": [
+        {
+          "title": "Inclusive design",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Color and contrast",
+          "lessons": 2,
+          "hours": 3
+        },
+        {
+          "title": "Typography",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Focus and keyboard patterns",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Accessible forms",
+          "lessons": 2,
+          "hours": 2
+        },
+        {
+          "title": "Accessibility review",
+          "lessons": 2,
+          "hours": 2
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "networking",
+      "title": "Computer Networking Essentials",
+      "categoryId": 4,
+      "category": "Cybersecurity",
+      "instructorId": 6,
+      "level": "Beginner",
+      "description": "Understand network models, IP addressing, routing and everyday network troubleshooting.",
+      "hours": 24,
+      "lessons": 18,
+      "price": 49,
+      "rating": 4.7,
+      "likes": 39,
+      "publishedAt": "2026-09-19",
+      "cover": "cybersecurity",
+      "widths": [
+        400,
+        600,
+        783
+      ],
+      "height": 200,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Explain network layers and protocols.",
+        "Interpret IP addresses and subnets.",
+        "Troubleshoot basic connectivity issues."
+      ],
+      "curriculum": [
+        {
+          "title": "Network models",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Ethernet and switching",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "IP addressing",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Routing",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "DNS and transport protocols",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Network troubleshooting",
+          "lessons": 3,
+          "hours": 4
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "linux-security",
+      "title": "Linux Security Fundamentals",
+      "categoryId": 4,
+      "category": "Cybersecurity",
+      "instructorId": 6,
+      "level": "Intermediate",
+      "description": "Learn secure Linux administration, file permissions, logging and system hardening.",
+      "hours": 26,
+      "lessons": 20,
+      "price": 69,
+      "rating": 4.6,
+      "likes": 35,
+      "publishedAt": "2026-09-29",
+      "cover": "cybersecurity",
+      "widths": [
+        400,
+        600,
+        783
+      ],
+      "height": 200,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Configure users and file permissions.",
+        "Review Linux security settings.",
+        "Interpret system logs for defensive monitoring."
+      ],
+      "curriculum": [
+        {
+          "title": "Linux users and groups",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "File permissions",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Service configuration",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Updates and hardening",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "System logs",
+          "lessons": 3,
+          "hours": 4
+        },
+        {
+          "title": "Security audit checklist",
+          "lessons": 3,
+          "hours": 4
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "web-security",
+      "title": "Web Application Security",
+      "categoryId": 4,
+      "category": "Cybersecurity",
+      "instructorId": 6,
+      "level": "Intermediate",
+      "description": "Learn to identify and prevent common web application vulnerabilities in a controlled environment.",
+      "hours": 30,
+      "lessons": 24,
+      "price": 79,
+      "rating": 4.8,
+      "likes": 31,
+      "publishedAt": "2026-10-09",
+      "cover": "cybersecurity",
+      "widths": [
+        400,
+        600,
+        783
+      ],
+      "height": 200,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Recognize common web security weaknesses.",
+        "Apply input validation and access controls.",
+        "Review an application using a defensive checklist."
+      ],
+      "curriculum": [
+        {
+          "title": "Web security principles",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Input validation",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Authentication and sessions",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Access control",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Secure headers and storage",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Defensive review project",
+          "lessons": 4,
+          "hours": 5
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "slug": "soc",
+      "title": "Security Operations Fundamentals",
+      "categoryId": 4,
+      "category": "Cybersecurity",
+      "instructorId": 6,
+      "level": "Intermediate",
+      "description": "Explore security monitoring, alert triage, log analysis and incident documentation.",
+      "hours": 32,
+      "lessons": 24,
+      "price": 89,
+      "rating": 4.5,
+      "likes": 27,
+      "publishedAt": "2026-10-19",
+      "cover": "cybersecurity",
+      "widths": [
+        400,
+        600,
+        783
+      ],
+      "height": 200,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Interpret common security log sources.",
+        "Prioritize security alerts.",
+        "Document findings and response actions."
+      ],
+      "curriculum": [
+        {
+          "title": "Security operations roles",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Log sources",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Alert triage",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Monitoring workflows",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Incident classification",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Incident report project",
+          "lessons": 4,
+          "hours": 5
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "cloud-security",
+      "title": "Cloud Security and IAM",
+      "categoryId": 4,
+      "category": "Cybersecurity",
+      "instructorId": 7,
+      "level": "Advanced",
+      "description": "Study cloud identity, least privilege, secure configuration and defensive monitoring.",
+      "hours": 34,
+      "lessons": 26,
+      "price": 99,
+      "rating": 4.7,
+      "likes": 23,
+      "publishedAt": "2026-10-29",
+      "cover": "cybersecurity",
+      "widths": [
+        400,
+        600,
+        783
+      ],
+      "height": 200,
+      "format": "Online",
+      "language": "English",
+      "outcomes": [
+        "Explain cloud shared responsibility.",
+        "Design least-privilege access policies.",
+        "Review cloud security configurations."
+      ],
+      "curriculum": [
+        {
+          "title": "Shared responsibility",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Identity and access management",
+          "lessons": 5,
+          "hours": 6
+        },
+        {
+          "title": "Network segmentation",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Data protection",
+          "lessons": 4,
+          "hours": 6
+        },
+        {
+          "title": "Audit logging",
+          "lessons": 4,
+          "hours": 5
+        },
+        {
+          "title": "Cloud security review",
+          "lessons": 4,
+          "hours": 5
+        }
+      ]
     }
   ],
   "t5_instructors": [
     {
       "id": 1,
-      "name": "John Smith"
+      "name": "John Smith",
+      "title": "Frontend Engineer"
     },
     {
       "id": 2,
-      "name": "Mary Johnson"
+      "name": "Mary Johnson",
+      "title": "UX Designer"
+    },
+    {
+      "id": 3,
+      "name": "Daniel Brooks",
+      "title": "Backend Engineer"
+    },
+    {
+      "id": 4,
+      "name": "Emily Carter",
+      "title": "Data Analyst"
+    },
+    {
+      "id": 5,
+      "name": "Alex Morgan",
+      "title": "Data Engineer"
+    },
+    {
+      "id": 6,
+      "name": "Sarah Mitchell",
+      "title": "Security Analyst"
+    },
+    {
+      "id": 7,
+      "name": "Michael Reed",
+      "title": "Cloud and DevOps Engineer"
+    },
+    {
+      "id": 8,
+      "name": "Olivia Bennett",
+      "title": "Product Designer"
     }
   ],
   "t5_categories": [
     {
       "id": 1,
-      "name": "Web Development"
+      "name": "Development",
+      "slug": "development"
     },
     {
       "id": 2,
-      "name": "Data Science"
+      "name": "Data Science",
+      "slug": "data-science"
+    },
+    {
+      "id": 3,
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "id": 4,
+      "name": "Cybersecurity",
+      "slug": "cybersecurity"
     }
   ],
   "t5_reviews": [
     {
       "id": 1,
       "courseId": 1,
-      "userId": 1,
-      "text": "Nice course",
+      "author": "Jamie R.",
+      "text": "The layout exercises helped me understand responsive design.",
       "rating": 5,
-      "date": "2025-08-15"
-    }
-  ],
-  "t5_enrollments": [
+      "date": "2026-11-15"
+    },
     {
-      "id": 1,
-      "courseId": 1,
-      "userId": 1,
-      "date": "2025-08-16"
+      "id": 2,
+      "courseId": 2,
+      "author": "Taylor M.",
+      "text": "The file processing project made Python easier to understand.",
+      "rating": 5,
+      "date": "2026-11-15"
+    },
+    {
+      "id": 3,
+      "courseId": 3,
+      "author": "Casey L.",
+      "text": "I liked the practical work with components and prototypes.",
+      "rating": 4,
+      "date": "2026-11-15"
+    },
+    {
+      "id": 4,
+      "courseId": 4,
+      "author": "Jordan K.",
+      "text": "The examples made routing and request validation clearer.",
+      "rating": 5,
+      "date": "2026-11-15"
+    },
+    {
+      "id": 5,
+      "courseId": 5,
+      "author": "Morgan D.",
+      "text": "The SQL exercises were practical and easy to follow.",
+      "rating": 4,
+      "date": "2026-11-15"
+    },
+    {
+      "id": 6,
+      "courseId": 6,
+      "author": "Alex P.",
+      "text": "A helpful overview of defensive security concepts.",
+      "rating": 5,
+      "date": "2026-11-15"
     }
   ],
+  "t5_enrollments": [],
   "t6_articles": [
     {
       "id": 1,

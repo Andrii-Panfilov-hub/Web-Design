@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Browse online IT courses by category and level." />
   <title>Courses | Course School</title>
-    <link rel="stylesheet" href="./styles/main.scss" />
+  <link rel="stylesheet" href="./styles/main.scss" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -109,30 +109,35 @@
 
           <label for="sort" data-i18n="common.sortBy">Sort by</label>
           <select id="sort" name="sort">
-            <option value="popular" data-i18n="courses.popular">Most popular</option>
-            <option value="price-asc" data-i18n="courses.priceAsc">Price: low to high</option>
-            <option value="price-desc" data-i18n="courses.priceDesc">Price: high to low</option>
+            <option value="popular">Most popular</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Highest rated</option>
+            <option value="newest">Newest first</option>
           </select>
 
           <button type="submit" data-i18n="common.search">Search</button>
         </form>
 
-        <p class="catalog__count">Showing <%= courses.length %> courses</p>
+        <p class="catalog__count" aria-live="polite"></p>
 
-        <ul class="catalog__list">
-          <% courses.forEach(course => { %>
-            <li>
-              <%- include("partials/card", {
-                course: course,
-                sizes: "(min-width: 1280px) 288px, (min-width: 768px) 45vw, calc(100vw - 32px)"
-              }) %>
-            </li>
-          <% }); %>
-        </ul>
+        <div class="catalog__status" role="status"></div>
+
+        <ul class="catalog__list" aria-busy="false"></ul>
+
+        <nav class="catalog__pagination" aria-label="Course pages"></nav>
       </section>
     </div>
   </main>
 
+  <%- include("partials/course-details", {
+    isHidden: true,
+    backHref: "#/list"
+  }) %>
+
+  <%- include("partials/card") %>
   <%- include("partials/footer") %>
+
+  <script type="module" src="./js/main.js"></script>
 </body>
 </html>
